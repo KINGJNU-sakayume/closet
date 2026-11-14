@@ -5,9 +5,11 @@
 ```sh
 npm install
 npm run dev        # http://localhost:5173
+npm run typecheck  # tsc -b
 npm test           # Vitest
 npm run e2e        # Playwright: 완료 확인 시나리오 1~12 + 접근성(axe, 키보드, 200% 확대). 스크린샷: e2e/screens/
 npm run build
+npm run preview    # 빌드 결과를 로컬에서 확인
 ```
 
 개발용 컴포넌트 모음과 예시 데이터 판정 결과: `/dev/components`
