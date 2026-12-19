@@ -14,6 +14,15 @@ npm run preview    # 빌드 결과를 로컬에서 확인
 
 개발용 컴포넌트 모음과 예시 데이터 판정 결과: `/dev/components`
 
+## 시작 안내 · Quick start
+
+탐색에서 고른 옷을 피팅 화면에서 조합해 보세요. 개발 중에는 `/dev/components`에서 예시 데이터와 화면 요소를 확인할 수 있습니다.
+
+Try outfit combinations in the fitting room. During development, open `/dev/components` to inspect components and sample data.
+
+- 관련 파일 · Explore — [`src/domain`](src/domain)
+- 로컬 실행 · Run locally — `npm ci && npm run dev`
+
 ## 테스트
 
 - 시나리오별 파일: `landing`(1), `explore`(2·3), `fitting`(4~7), `closet-shopping`(7·8·11), `register`(9), `mobile`(10), `a11y`(12).
